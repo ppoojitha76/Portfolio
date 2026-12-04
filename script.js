@@ -1,4 +1,3 @@
-
 (() => {
   'use strict';
 
@@ -10,7 +9,7 @@
   // Hero typing animation
   const typingElement = $('#typing-text');
 
-  if (typingElement && !reduceMotion) {
+  if (typingElement) {
     const roles = [
       'Data Analyst',
       'SQL Developer',
@@ -20,7 +19,7 @@
 
     let roleIndex = 0;
     let characterIndex = roles[0].length;
-    let deleting = false;
+    let deleting = true;
 
     const typeNext = () => {
       const role = roles[roleIndex];
@@ -771,4 +770,3 @@ ORDER BY total_sales DESC;`;
   runButton.disabled = true;
   initialiseDatabase();
 })();
-s
